@@ -1,0 +1,9 @@
+{
+  "source": ["aws.sagemaker"],
+  "detail-type": ["SageMaker Model Package State Change"],
+  "detail": {
+    "ModelPackageGroupName": ["ModelGate"],
+    "ModelPackageStatus": ["Completed"],
+    "ModelApprovalStatus": ["Approved", "Rejected"]
+  }
+}
